@@ -1,0 +1,8 @@
+[package]
+name = "peritia-core"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "Shared types and errors for PeritiaOS engines"
+
+[dependencies]

@@ -1,0 +1,9 @@
+[package]
+name = "peritia-pkg"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "PeritiaOS package manager (stub)"
+
+[dependencies]
+peritia-core = { path = "../peritia-core" }
