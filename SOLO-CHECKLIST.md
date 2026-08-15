@@ -37,9 +37,10 @@ Order is intentional. Do not skip ahead to wizard/TUI polish.
   - Branch: `os/m1-b1-core`
 
 ### B2 — Image / rootfs path (documented)
-- [ ] Decide how M1 image is produced (script or notes under `docs/`)
-- [ ] ADR: Btrfs layout in site `docs/decisions/` or backend `docs/`
-- [ ] Default artifact path agreed: `dist/os/peritia-m1.img` (site smoke) or backend equivalent
+- [x] Decide how M1 image is produced (script or notes under `docs/`)
+- [x] ADR: Btrfs layout in site `docs/decisions/` or backend `docs/`
+- [x] Default artifact path agreed: `dist/os/peritia-m1.img` (site smoke) or backend equivalent
+  - Branch: `os/m1-b2-image-adr` (stacked on B1)
 
 ### B3 — Package stub that does one real thing
 - [ ] `peritia-pkg`: install or pin **one** package/file into a rootfs or chroot fixture
