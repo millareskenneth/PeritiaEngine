@@ -32,8 +32,9 @@ Build nothing fancy — make the lane runnable.
 Order is intentional. Do not skip ahead to wizard/TUI polish.
 
 ### B1 — Core types
-- [ ] Flesh `peritia-core` (paths, error type, result alias)
-- [ ] Unit tests for error display / helpers
+- [x] Flesh `peritia-core` (paths, error type, result alias)
+- [x] Unit tests for error display / helpers
+  - Branch: `os/m1-b1-core`
 
 ### B2 — Image / rootfs path (documented)
 - [ ] Decide how M1 image is produced (script or notes under `docs/`)
