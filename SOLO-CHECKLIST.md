@@ -53,8 +53,9 @@ Order is intentional. Do not skip ahead to wizard/TUI polish.
   - Branch: `os/m1-b4-declare-yaml` (stacked on B3)
 
 ### F1 — CLI thin shell only
-- [ ] `peritia` CLI: `version` / `help` call into backend libs when ready (path or crates.io path deps later)
-- [ ] No wizard UI yet beyond stub message
+- [x] `peritia` CLI: `version` / `help` call into backend libs when ready (path or crates.io path deps later)
+- [x] No wizard UI yet beyond stub message
+  - Frontend branch: `os/m1-f1-wire-engines` (path-deps into this engine tree)
 
 **M1 exit:** visitor sentence ready + `scripts/os/smoke-m1.sh` documents boot path (SKIP until image exists; PASS when image boots)
 
