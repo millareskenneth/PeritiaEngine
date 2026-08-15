@@ -8,6 +8,8 @@ Organized for **one person**. Use with GitHub Projects (Board): columns
 
 **Rule:** one OS milestone at a time. Cap site polish at ~20% once OS work is active.
 
+**Foggy on jargon?** [LEARN-PHASE1.md](./LEARN-PHASE1.md) — week-by-week terms for M1.
+
 ---
 
 ## Phase 0 — Workshop (do first, ~1–2 days)
