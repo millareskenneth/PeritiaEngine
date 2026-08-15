@@ -43,8 +43,9 @@ Order is intentional. Do not skip ahead to wizard/TUI polish.
   - Branch: `os/m1-b2-image-adr` (stacked on B1)
 
 ### B3 — Package stub that does one real thing
-- [ ] `peritia-pkg`: install or pin **one** package/file into a rootfs or chroot fixture
-- [ ] Integration test with a tiny fixture directory (no full VM required yet)
+- [x] `peritia-pkg`: install or pin **one** package/file into a rootfs or chroot fixture
+- [x] Integration test with a tiny fixture directory (no full VM required yet)
+  - Branch: `os/m1-b3-pkg-fixture` (stacked on B2)
 
 ### B4 — Declare stub
 - [ ] `peritia-declare`: parse a minimal YAML subset (version + one key)
