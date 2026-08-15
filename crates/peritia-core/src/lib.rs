@@ -5,6 +5,12 @@
 
 #![forbid(unsafe_code)]
 
+mod paths;
+
+pub use paths::{
+    DEFAULT_FIXTURE_ROOT_REL, DEFAULT_M1_IMAGE_REL, default_fixture_root, default_m1_image_path,
+};
+
 use std::fmt;
 use std::path::{Path, PathBuf};
 
