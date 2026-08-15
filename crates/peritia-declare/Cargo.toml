@@ -3,7 +3,9 @@ name = "peritia-declare"
 version = "0.1.0"
 edition.workspace = true
 license.workspace = true
-description = "Declarative .peritia.yaml engine (stub)"
+description = "Declarative .peritia.yaml engine (minimal parse for M1 B4)"
 
 [dependencies]
 peritia-core = { path = "../peritia-core" }
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
